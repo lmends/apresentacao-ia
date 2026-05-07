@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Apresentação Completa — IA no Dia a Dia</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="animated-bg"></div>
+  <div class="grid-overlay"></div>
+
+  <a href="index.html" class="nav-back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="19" y1="12" x2="5" y2="12"></line>
+      <polyline points="12 19 5 12 12 5"></polyline>
+    </svg>
+    Voltar ao Menu
+  </a>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- =============== CAPA =============== -->
+      <section class="cover-slide">
+        <div class="module-badge">
+          <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);"></span>
+          Treinamento Integral
+        </div>
+        <h2 style="font-size: 3.4em;">IA no Dia a Dia</h2>
+        <h3>Como produzir mais — sem fazer mais esforço</h3>
+      </section>
+
+      <!-- =============== DIVISOR M1 =============== -->
+      <section data-background-gradient="linear-gradient(135deg, rgba(37,99,235,0.22), rgba(34,211,238,0.10))">
+        <div class="cover-slide">
+          <div class="module-badge">Parte 01</div>
+          <h2 style="font-size: 3em;">Conceitos Essenciais</h2>
+          <h3>Como sair do amadorismo</h3>
+        </div>
+      </section>
+
+      <!-- 1. Amador vs Avançado (cascata) -->
+      <section>
+        <span class="pill">Contexto</span>
+        <h2>Uso Amador vs. Avançado</h2>
+
+        <p class="fragment slide-up">A maioria das pessoas usa a IA como um <strong>"Google melhorado"</strong>, fazendo perguntas curtas e esperando mágica.</p>
+
+        <div class="compare-grid">
+          <div class="compare-card bad fragment slide-up">
+            <div class="label"><span>✕</span> Uso Amador</div>
+            "Como responder paciente irritado com cancelamento de agenda?"
+          </div>
+          <div class="compare-card good fragment slide-up">
+            <div class="label"><span>✓</span> Uso Avançado</div>
+            "Crie 3 respostas possíveis para lidar com pacientes que possam reclamar do tempo de espera. Tom apaziguador, máximo 3 linhas cada."
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. A IA não te substitui (cascata) -->
+      <section>
+        <span class="pill">Mindset</span>
+        <h2>A IA não te substitui — ela te <span class="baby">amplifica</span></h2>
+        <p>Ela permite que você faça o trabalho de 3 pessoas no mesmo tempo.</p>
+
+        <div class="feature-grid">
+          <div class="feature-card fragment slide-up">
+            <div class="icon">🎬</div>
+            <h4>Automação</h4>
+            <p>Você passa a ser <strong>revisor</strong> de conteúdo, não criador do zero.</p>
+          </div>
+          <div class="feature-card fragment slide-up">
+            <div class="icon">⚡</div>
+            <h4>Velocidade</h4>
+            <p>Texto que levaria <strong>2 horas</strong> é rascunhado em 2-5 minutos.</p>
+          </div>
+          <div class="feature-card fragment slide-up">
+            <div class="icon">📈</div>
+            <h4>Escala</h4>
+            <p>Quem domina a IA <strong>substitui quem não sabe usar</strong>.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Efeito Multiplicador -->
+      <section>
+        <span class="pill">Insight central</span>
+        <h2>O Efeito Multiplicador</h2>
+
+        <div class="stat-row">
+          <div class="stat-card fragment slide-up">
+            <div class="num">2-10x</div>
+            <div class="label">Mais produção</div>
+          </div>
+          <div class="stat-card fragment slide-up" style="border-color: rgba(185,28,28,0.5); background: rgba(127,29,29,0.10);">
+            <div class="num" style="background: linear-gradient(135deg, #b91c1c, #f87171); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">10x</div>
+            <div class="label">Mais erros se mal usado</div>
+          </div>
+        </div>
+
+        <div class="fragment slide-up" style="margin-top: 20px; padding: 18px 22px; background: linear-gradient(135deg, rgba(37,99,235,0.18), rgba(34,211,238,0.08)); border-left: 5px solid var(--baby-blue); border-radius: 12px;">
+          <p style="margin: 0; font-size: 1.15em; color: var(--text);"><strong>A IA é obediente.</strong> <span class="baby">Instrução ruim → resposta ruim em segundos.</span></p>
+        </div>
+
+        <p class="fragment slide-up" style="margin-top: 14px;"><span class="bad">Risco:</span> copiar e colar sem ler. A IA não tem o contexto do seu negócio se você não ensinar.</p>
+      </section>
+
+      <!-- 4. Fundamento -->
+      <section>
+        <span class="pill">Fundamento</span>
+        <h2>A IA não pensa, prevê padrões</h2>
+
+        <div class="split">
+          <div>
+            <p>O ChatGPT não tem "consciência". É um <strong>modelo matemático gigante</strong>.</p>
+            <p>Ele analisa sua frase e calcula, com base em milhões de textos, qual a próxima palavra <span class="accent">mais provável</span>.</p>
+          </div>
+          <div class="img-slot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/></svg>
+            Espaço para imagem — diagrama de probabilidade
+          </div>
+        </div>
+
+        <div class="prompt-box warn">
+<strong>Impacto prático:</strong> Por tentar agradar estatisticamente, a IA sempre tenta dar uma resposta — mesmo que não saiba.
+        </div>
+      </section>
+
+      <!-- 5. Alucinação - pergunta primeiro, resposta depois -->
+      <section>
+        <span class="pill" style="background: rgba(185,28,28,0.18); border-color: rgba(185,28,28,0.5); color: var(--bordo-light);">Risco crítico</span>
+        <h2>Alucinação — o que é?</h2>
+
+        <div class="fragment slide-up" style="text-align: center; margin: 40px 0; font-size: 1.6em; font-weight: 700; color: var(--baby-blue);">
+          Como vocês definem alucinação da IA?
+        </div>
+
+        <div class="fragment slide-up prompt-box bad">
+<strong>Alucinação:</strong> quando a IA <em>inventa</em> dados, preços, regras ou fatos com extrema confiança — como se fosse verdade absoluta.
+        </div>
+      </section>
+
+      <!-- 5b. Alucinação na prática (AmorSaúde) -->
+      <section>
+        <span class="pill" style="background: rgba(185,28,28,0.18); border-color: rgba(185,28,28,0.5); color: var(--bordo-light);">Caso real</span>
+        <h2>Exemplo prático na clínica</h2>
+
+        <div class="compare-grid">
+          <div class="compare-card bad fragment slide-up">
+            <div class="label"><span>✕</span> Sem contexto</div>
+            <strong>"Qual o valor da consulta na AmorSaúde?"</strong><br><br>
+            → A IA chuta com confiança: <strong>"R$ 15,00"</strong>.<br>
+            <em>Valor totalmente inventado.</em>
+          </div>
+          <div class="compare-card good fragment slide-up">
+            <div class="label"><span>✓</span> Com contexto</div>
+            <strong>"De acordo com o site amorsaude.com.br, qual o valor da consulta particular?"</strong><br><br>
+            → Agora ela responde: <strong>"R$ 60,00"</strong>.<br>
+            <em>Valor real, baseado na fonte.</em>
+          </div>
+        </div>
+
+        <p class="fragment slide-up" style="text-align: center; margin-top: 20px; font-size: 1.1em;">
+          A solução é <strong class="baby">forneça as regras antes</strong> — a IA não adivinha o que ela não conhece.
+        </p>
+      </section>
+
+      <!-- 6. Genérico vs Contextualizado (cascata) -->
+      <section>
+        <span class="pill">Comparativo prático</span>
+        <h2>Pedido Genérico vs. Contextualizado</h2>
+
+        <div class="fragment slide-up">
+          <div class="compare-card bad" style="margin: 14px 0;">
+            <div class="label">❌ Genérico</div>
+            <strong>"Escreva mensagem para confirmar consulta."</strong><br><br>
+            <em>Resultado: muito formal, engessado, longo.</em>
+          </div>
+        </div>
+
+        <div class="fragment slide-up">
+          <div class="compare-card good" style="margin: 14px 0;">
+            <div class="label">✅ Contextualizado</div>
+            <strong>"Aja como nossa recepcionista Ana. WhatsApp curto (max 3 linhas) lembrando do retorno amanhã às 14h. Tom amigável + emoji."</strong><br><br>
+            <em>"Oi [Nome]! Tudo bem? Passando só pra lembrar do nosso retorno amanhã às 14h. Te esperamos! 😊"</em>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Regra de Ouro -->
+      <section>
+        <span class="pill" style="background: rgba(251,191,36,0.15); border-color: rgba(251,191,36,0.4); color: var(--yellow);">Regra de Ouro</span>
+        <h2>A qualidade depende do contexto</h2>
+
+        <div class="quote-block">
+          A qualidade da resposta é proporcional<br>ao contexto fornecido.
+        </div>
+
+        <div class="compare-grid" style="margin-top: 30px;">
+          <div class="compare-card bad">
+            <strong>Lixo entra</strong> → Lixo sai
+          </div>
+          <div class="compare-card good">
+            <strong>Contexto rico entra</strong> → Material pronto sai
+          </div>
+        </div>
+      </section>
+
+      <!-- =============== DIVISOR M2 =============== -->
+      <section data-background-gradient="linear-gradient(135deg, rgba(34,211,238,0.18), rgba(74,222,128,0.10))">
+        <div class="cover-slide">
+          <div class="module-badge">Parte 02</div>
+          <h2 style="font-size: 3em;">Aplicação na Clínica</h2>
+          <h3>Atendimento, Comercial e Marketing</h3>
+        </div>
+      </section>
+
+      <!-- 8. Onde a IA entra (cascata) -->
+      <section>
+        <span class="pill">Visão geral</span>
+        <h2>Onde a IA entra na clínica?</h2>
+        <p>A IA pode atuar em <strong>todas as frentes</strong> de relacionamento.</p>
+
+        <div class="feature-grid">
+          <div class="feature-card fragment slide-up">
+            <div class="icon">📞</div>
+            <h4>Primeiro contato</h4>
+            <p>Agendamento e qualificação inicial.</p>
+          </div>
+          <div class="feature-card fragment slide-up">
+            <div class="icon">💬</div>
+            <h4>Negociação</h4>
+            <p>Quebra de objeções em orçamentos altos.</p>
+          </div>
+          <div class="feature-card fragment slide-up">
+            <div class="icon">🔄</div>
+            <h4>Pós-venda</h4>
+            <p>Reativação de pacientes antigos.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Atendimento -->
+      <section>
+        <span class="pill" style="background: rgba(34,211,238,0.15); border-color: rgba(34,211,238,0.4); color: var(--cyan);">Atendimento</span>
+        <h2>Aplicação: Atendimento</h2>
+        <p>Criação de esteiras e roteiros padrão (SOPs).</p>
+        <ul>
+          <li><strong>Reversão de cancelamentos:</strong> scripts empáticos para reagendar.</li>
+          <li><strong>Gestão de crises:</strong> como avisar atrasos médicos sem irritar.</li>
+        </ul>
+
+        <div class="prompt-box good">
+"Crie um script de WhatsApp para avisar que a Dra. Laura está com 40 minutos de atraso devido a uma emergência cirúrgica. Dê duas opções: uma formal e outra acolhedora."
+        </div>
+      </section>
+
+      <!-- 10. Comercial -->
+      <section>
+        <span class="pill" style="background: rgba(96,165,250,0.18); border-color: rgba(96,165,250,0.45); color: var(--baby-blue);">Comercial</span>
+        <h2>Aplicação: Comercial</h2>
+        <p>Treinamento de vendas e quebra de objeções via roleplay.</p>
+
+        <div class="prompt-box">
+<strong style="color: var(--baby-blue);">Roleplay de vendas:</strong>
+
+"Quero treinar vendas. Você será um paciente que achou nosso orçamento de harmonização muito caro. Eu serei o avaliador. Fale sua primeira objeção e aguarde minha resposta. Seja um paciente desconfiado."
+        </div>
+      </section>
+
+      <!-- 11. Marketing -->
+      <section>
+        <span class="pill" style="background: rgba(251,191,36,0.15); border-color: rgba(251,191,36,0.4); color: var(--yellow);">Marketing</span>
+        <h2>Aplicação: Marketing</h2>
+        <p>Fim da tela em branco para criação de conteúdo.</p>
+        <ul class="checked">
+          <li>Calendário editorial de 30 dias</li>
+          <li>Adaptação de textos longos para Reels/TikTok</li>
+        </ul>
+
+        <div class="prompt-box tip">
+"Atuamos com odontopediatria. Crie cronograma de 1 mês de posts para Instagram (2 por semana) focados em mães de primeira viagem sobre a primeira ida ao dentista. Formato tabela (Dia | Tema | Legenda)."
+        </div>
+      </section>
+
+      <!-- 12. Direção -->
+      <section>
+        <span class="pill" style="background: rgba(185,28,28,0.18); border-color: rgba(185,28,28,0.5); color: var(--bordo-light);">Importante</span>
+        <h2>Direção é fundamental</h2>
+        <p>A IA é o estagiário mais rápido do mundo — mas você ainda é o gerente.</p>
+
+        <div class="feature-grid">
+          <div class="feature-card fragment slide-up">
+            <div class="icon">🎯</div>
+            <h4>Diretrizes de marca</h4>
+            <p>Sua clínica fala formal ou informal?</p>
+          </div>
+          <div class="feature-card fragment slide-up">
+            <div class="icon">📚</div>
+            <h4>Informações reais</h4>
+            <p>Ela precisa de dados base concretos.</p>
+          </div>
+          <div class="feature-card fragment slide-up">
+            <div class="icon">✋</div>
+            <h4>Revisão humana</h4>
+            <p>Toque final humano antes do envio é obrigatório.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============== DIVISOR M3 =============== -->
+      <section data-background-gradient="linear-gradient(135deg, rgba(96,165,250,0.20), rgba(127,29,29,0.10))">
+        <div class="cover-slide">
+          <div class="module-badge">Parte 03</div>
+          <h2 style="font-size: 3em;">A Ciência dos Prompts</h2>
+          <h3>Como pedir corretamente para a máquina</h3>
+        </div>
+      </section>
+
+      <!-- 13. OCFT (cascata) -->
+      <section>
+        <span class="pill">Fórmula essencial</span>
+        <h2>A Estrutura Perfeita: OCFT</h2>
+
+        <div class="feature-grid">
+          <div class="feature-card fragment slide-up" style="border-left: 4px solid var(--baby-blue);">
+            <div class="icon" style="background: rgba(147,197,253,0.2);">🎯</div>
+            <h4 style="color: var(--baby-blue);">[O]bjetivo</h4>
+            <p>O que você quer? <em>(Escreva um email)</em></p>
+          </div>
+          <div class="feature-card fragment slide-up" style="border-left: 4px solid var(--orange);">
+            <div class="icon" style="background: rgba(251,146,60,0.2);">🌐</div>
+            <h4 style="color: var(--orange);">[C]ontexto</h4>
+            <p>Por que e para quem? <em>(Reativar pacientes 2023)</em></p>
+          </div>
+          <div class="feature-card fragment slide-up" style="border-left: 4px solid var(--green);">
+            <div class="icon" style="background: rgba(74,222,128,0.2);">📐</div>
+            <h4 style="color: var(--green);">[F]ormato</h4>
+            <p>Como entregar? <em>(Tabela, tópicos, 150 palavras)</em></p>
+          </div>
+          <div class="feature-card fragment slide-up" style="border-left: 4px solid var(--cyan);">
+            <div class="icon" style="background: rgba(34,211,238,0.2);">🎭</div>
+            <h4 style="color: var(--cyan);">[T]om</h4>
+            <p>Qual personalidade? <em>(Profissional, caloroso)</em></p>
+          </div>
+        </div>
+
+        <div class="quote-block fragment slide-up" style="font-size: 1.2em; margin-top: 24px;">
+          A fórmula OCFT é a base de bons resultados.
+        </div>
+      </section>
+
+      <!-- 14. Erro mais comum -->
+      <section>
+        <span class="pill">Erro comum</span>
+        <h2>O Erro Mais Comum</h2>
+        <p>Esquecer o <span class="highlight">Tom</span> e o <span class="highlight">Formato</span>.</p>
+
+        <div class="compare-grid">
+          <div class="compare-card bad">
+            <div class="label">Sem TOM</div>
+            A IA escreve parecendo locutor de telejornal.
+          </div>
+          <div class="compare-card bad">
+            <div class="label">Sem FORMATO</div>
+            Artigo de 5 páginas quando precisava de recado de 2 linhas.
+          </div>
+        </div>
+      </section>
+
+      <!-- 15. Tokens -->
+      <section>
+        <span class="pill" style="background: rgba(34,211,238,0.15); border-color: rgba(34,211,238,0.4); color: var(--cyan);">Conceito técnico</span>
+        <h2>O que são Tokens?</h2>
+        <p>O token é a <strong>"sílaba" ou "palavra"</strong> que a máquina lê e cobra.</p>
+        <ul>
+          <li>As IAs possuem <strong>limite de memória de curto prazo</strong> por conversa.</li>
+          <li>Se a conversa fica gigante, ela começa a esquecer o que você disse lá em cima.</li>
+        </ul>
+
+        <div class="prompt-box warn">
+A "Context Window" é a memória de curto prazo. Quanto maior o chat, mais ela esquece as regras iniciais.
+        </div>
+      </section>
+
+      <!-- 16. Modo Roteiro (substitui Homem das Cavernas) -->
+      <section>
+        <span class="pill" style="background: rgba(74,222,128,0.15); border-color: rgba(74,222,128,0.4); color: var(--green);">Método secreto</span>
+        <h2>Modo Roteiro</h2>
+        <p>Escreva prompts como se fosse um <strong>roteiro estruturado</strong> — separe ação, regras e dados visualmente. A IA segue à risca, sem alucinar.</p>
+
+        <div class="prompt-box good">
+<strong>EXEMPLO — MODO ROTEIRO:</strong>
+
+AÇÃO: Criar 3 opções de assunto de email.
+TEMA: Promoção dia das mães (Clareamento 20% OFF).
+PÚBLICO: Pacientes ativos.
+
+REGRAS:
+— Máximo 5 palavras.
+— Usar curiosidade.
+— Não usar a palavra "promoção".
+        </div>
+
+        <p style="text-align: center; color: var(--green); font-weight: 600; margin-top: 16px;">Direto, estruturado, sem rodeios. A IA entrega exatamente o que você pediu.</p>
+      </section>
+
+      <!-- =============== DIVISOR M4 =============== -->
+      <section data-background-gradient="linear-gradient(135deg, rgba(74,222,128,0.18), rgba(96,165,250,0.10))">
+        <div class="cover-slide">
+          <div class="module-badge">Parte 04</div>
+          <h2 style="font-size: 3em;">Modelos e Boas Práticas</h2>
+          <h3>Qual IA usar e como proteger sua clínica</h3>
+        </div>
+      </section>
+
+      <!-- 17. Caixa de Ferramentas -->
+      <section>
+        <span class="pill">Modelos</span>
+        <h2>A Caixa de Ferramentas</h2>
+        <p>Não confie em apenas uma ferramenta para tudo.</p>
+        <ul>
+          <li>Se uma sair do ar, você precisa saber ir para outra.</li>
+          <li>Cada empresa treinou seu modelo com focos diferentes (criatividade vs precisão vs dados).</li>
+        </ul>
+      </section>
+
+      <!-- 18. ChatGPT (com prós e contras) -->
+      <section>
+        <h2 style="color: #34d399;">ChatGPT (OpenAI)</h2>
+        <p>O <strong>cérebro lógico e estratégico</strong>.</p>
+
+        <div class="pros-cons">
+          <div class="pro">
+            <div class="label">✓ Melhor lado</div>
+            Planejamento, brainstorming, tradução estrutural e criação de manuais. Ótimo para pensar projetos complexos.
+          </div>
+          <div class="con">
+            <div class="label">✕ Pior lado</div>
+            Texto puro soa "muito IA" — palavras como <em>"potencializar"</em>, <em>"mergulhar"</em>, <em>"jornada"</em>.
+          </div>
+        </div>
+      </section>
+
+      <!-- 19. Claude (com prós e contras) -->
+      <section>
+        <h2 style="color: #fbbf24;">Claude (Anthropic)</h2>
+        <p>O <strong>redator genial</strong> de copywriting.</p>
+
+        <div class="pros-cons">
+          <div class="pro">
+            <div class="label">✓ Melhor lado</div>
+            Escrita <strong>muito mais humana e natural</strong>. Limite de leitura enorme — você joga PDFs gigantes para ele analisar.
+          </div>
+          <div class="con">
+            <div class="label">✕ Pior lado</div>
+            <strong>Janela de uso de 5 horas</strong> — depois trava até reabrir. No plano gratuito, gasta o recurso máximo rapidamente.
+          </div>
+        </div>
+      </section>
+
+      <!-- 20. Gemini (com prós e contras) -->
+      <section>
+        <h2 style="color: var(--cyan);">Gemini (Google)</h2>
+        <p>O <strong>analista de dados atualizado</strong>.</p>
+
+        <div class="pros-cons">
+          <div class="pro">
+            <div class="label">✓ Melhor lado</div>
+            Buscas na web em <strong>tempo real</strong> e integração nativa com Google Sheets/Docs. Notícias atuais sem custo.
+          </div>
+          <div class="con">
+            <div class="label">✕ Pior lado</div>
+            Texto criativo é mais raso que Claude. Para <em>copywriting</em> humano, perde feio.
+          </div>
+        </div>
+      </section>
+
+      <!-- 21. Fluxo Integrado -->
+      <section>
+        <span class="pill" style="background: rgba(96,165,250,0.18); border-color: rgba(96,165,250,0.45); color: var(--baby-blue);">Fluxo profissional</span>
+        <h2>Fluxo de Trabalho Integrado</h2>
+        <p>Profissionais avançados <strong>combinam</strong> os modelos.</p>
+
+        <div class="glass-card">
+          <ol style="padding-left: 0; list-style: none; margin: 0;">
+            <li class="fragment slide-up" style="margin: 12px 0; padding: 14px 18px; background: rgba(74,222,128,0.10); border-left: 4px solid var(--green); border-radius: 8px;">
+              <strong style="color: var(--green);">1. ChatGPT:</strong> "Atue como gerente comercial e liste 5 ideias para batermos a meta de Invisalign neste mês."
+            </li>
+            <li class="fragment slide-up" style="margin: 12px 0; padding: 14px 18px; background: rgba(251,146,60,0.10); border-left: 4px solid var(--orange); border-radius: 8px;">
+              <strong style="color: var(--orange);">2. Claude:</strong> "Com base na ideia 3, escreva a sequência de mensagens de WhatsApp para os pacientes."
+            </li>
+            <li class="fragment slide-up" style="margin: 12px 0; padding: 14px 18px; background: rgba(34,211,238,0.10); border-left: 4px solid var(--cyan); border-radius: 8px;">
+              <strong style="color: var(--cyan);">3. Gemini:</strong> "Transforme em tabela (Data | Ação | Responsável) e exporte para Google Sheets."
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 22. O QUE NÃO FAZER (blocos chamativos) -->
+      <section>
+        <span class="pill" style="background: rgba(185,28,28,0.20); border-color: rgba(185,28,28,0.55); color: #fca5a5;">⚠ Risco real</span>
+        <h2>O que NÃO fazer</h2>
+
+        <div class="danger-grid">
+          <div class="danger-block fragment slide-up">
+            <div class="danger-icon">🔒</div>
+            <h4>Vazar Dados (LGPD)</h4>
+            <p>Nada de nomes, CPFs, exames reais ou faturamento. As plataformas <strong>treinam com seus dados</strong>.<br><br>Use: <em>"Paciente A, Paciente B"</em>.</p>
+          </div>
+          <div class="danger-block fragment slide-up">
+            <div class="danger-icon">🩺</div>
+            <h4>Pular Revisão Médica</h4>
+            <p>Recomendações técnicas (cuidados pós-op) <strong>precisam de validação</strong> humana especialista antes de qualquer envio.</p>
+          </div>
+          <div class="danger-block fragment slide-up">
+            <div class="danger-icon">📋</div>
+            <h4>Ctrl+C / Ctrl+V Preguiçoso</h4>
+            <p>Mandar e-mail com <em>"[Insira o nome da clínica aqui]"</em> porque não leu até o final. <strong>Sempre revise.</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============== ENCERRAMENTO (impact slide com grow→shrink) =============== -->
+      <section class="impact-slide">
+        <h2 class="impact-title">A IA não substitui pessoas</h2>
+        <p class="fragment impact-sub">Pessoas que usam IA <strong>substituirão</strong> pessoas que não usam.</p>
+      </section>
+
+      <section class="cover-slide">
+        <div class="module-badge">Ação</div>
+        <h2 style="font-size: 2.6em;">Não existe tempo certo<br>para começar.</h2>
+        <h3 style="margin-top: 10px; color: var(--baby-blue);">O certo é começar hoje, da maneira correta.</h3>
+        <p class="fragment slide-up" style="font-size: 1.15em; max-width: 720px; margin-top: 30px;">
+          Quem aplicar a estrutura <strong class="blue">OCFT</strong> e o <strong class="accent">Modo Roteiro</strong> a partir de hoje, dobra a produtividade na próxima semana.
+        </p>
+        <p class="fragment slide-up" style="margin-top: 30px; color: var(--baby-blue); font-size: 1.5em; font-weight: 700;">
+          Mãos à obra. 🚀
+        </p>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+  <script>
+    // Detecta se essa janela é a "preview do próximo slide" (rodando dentro
+    // do iframe da janela do apresentador). Se for, esconde a UI extra.
+    const URL_PARAMS = new URLSearchParams(location.search);
+    const IS_NEXT_VIEW = URL_PARAMS.get('nextview') === '1';
+    if (IS_NEXT_VIEW) document.body.classList.add('next-view');
+
+    Reveal.initialize({
+      hash: true,
+      slideNumber: IS_NEXT_VIEW ? false : 'c/t',
+      transition: IS_NEXT_VIEW ? 'none' : 'slide',
+      backgroundTransition: 'fade',
+      controls: !IS_NEXT_VIEW,
+      progress: !IS_NEXT_VIEW,
+      keyboard: !IS_NEXT_VIEW,
+      width: 1280,
+      height: 800,
+      margin: 0.06,
+      minScale: 0.2,
+      maxScale: 2.0
+    });
+
+    // Impact slide: quando o fragment "impact-sub" aparece, o título encolhe
+    Reveal.on('fragmentshown', e => {
+      const sec = e.fragment.closest('section');
+      if (sec && sec.classList.contains('impact-slide')) sec.classList.add('phase-2');
+    });
+    Reveal.on('fragmenthidden', e => {
+      const sec = e.fragment.closest('section');
+      if (sec && sec.classList.contains('impact-slide')) sec.classList.remove('phase-2');
+    });
+
+    /* ============================================================
+       VISÃO DO APRESENTADOR — somente o próximo slide.
+       Aperta "S" para abrir/focar a janela do apresentador.
+       ============================================================ */
+    let speakerWin = null;
+    let speakerIframe = null;
+    let speakerNotes = null;
+    let speakerProgNum = null;
+    let speakerProgTot = null;
+
+    if (!IS_NEXT_VIEW) {
+      document.addEventListener('keydown', e => {
+        const tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        if (e.ctrlKey || e.altKey || e.metaKey) return;
+        if (e.key === 's' || e.key === 'S') {
+          e.preventDefault();
+          e.stopPropagation();
+          openSpeakerView();
+        }
+      }, true);
+
+      Reveal.on('slidechanged', updateSpeakerView);
+      Reveal.on('fragmentshown', updateSpeakerView);
+      Reveal.on('fragmenthidden', updateSpeakerView);
+    }
+
+    function openSpeakerView() {
+      if (speakerWin && !speakerWin.closed) {
+        speakerWin.focus();
+        return;
+      }
+
+      speakerWin = window.open('', 'ia_speaker_view', 'width=1280,height=820');
+      if (!speakerWin) {
+        alert('Permita pop-ups neste site para abrir a visão do apresentador.');
+        return;
+      }
+
+      const iframeUrl = location.origin + location.pathname + '?nextview=1#/0';
+
+      speakerWin.document.open();
+      speakerWin.document.write(`<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Próximo Slide — Apresentador</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #020611; color: #f1f5f9; font-family: 'Segoe UI', system-ui, sans-serif; height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+.label { padding: 10px 22px; background: linear-gradient(90deg, #2563eb, #22d3ee); color: white; font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; display: flex; justify-content: space-between; align-items: center; }
+.next-container { flex: 1; position: relative; background: #050d1f; }
+.next-container iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.info-bar { padding: 16px 24px; display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center; background: rgba(0,0,0,0.85); border-top: 1px solid rgba(96,165,250,0.25); min-height: 110px; max-height: 220px; }
+.clock { font-size: 34px; font-weight: 800; color: #93c5fd; font-variant-numeric: tabular-nums; line-height: 1; }
+.clock small { display: block; font-size: 11px; font-weight: 600; color: #64748b; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 4px; }
+.notes { font-size: 17px; line-height: 1.5; color: #cbd5e1; overflow-y: auto; max-height: 160px; }
+.notes:empty::before { content: 'Sem notas para este slide'; color: #475569; font-style: italic; }
+.progress { font-size: 13px; color: #94a3b8; text-align: right; line-height: 1.3; }
+.progress strong { display: block; font-size: 26px; color: #f1f5f9; font-weight: 800; line-height: 1; }
+</style>
+</head>
+<body>
+<div class="label">
+  <span>Próximo Slide</span>
+  <span style="font-size: 11px; opacity: 0.85; letter-spacing: 0.08em;">Aperte S na janela principal para focar aqui</span>
+</div>
+<div class="next-container"><iframe id="next" src="${iframeUrl}"></iframe></div>
+<div class="info-bar">
+  <div class="clock"><span id="clock">00:00:00</span><small>Tempo decorrido</small></div>
+  <div class="notes" id="notes"></div>
+  <div class="progress"><strong id="prog-num">—</strong><span>de <span id="prog-total">—</span></span></div>
+</div>
+<` + `script>
+const start = Date.now();
+function tick(){
+  const e = Math.floor((Date.now()-start)/1000);
+  const h = String(Math.floor(e/3600)).padStart(2,'0');
+  const m = String(Math.floor((e%3600)/60)).padStart(2,'0');
+  const s = String(e%60).padStart(2,'0');
+  const el = document.getElementById('clock');
+  if (el) el.textContent = h+':'+m+':'+s;
+}
+setInterval(tick, 1000); tick();
+</` + `script>
+</body>
+</html>`);
+      speakerWin.document.close();
+
+      // Guarda referências e atualiza assim que carregar
+      const setupRefs = () => {
+        try {
+          speakerIframe = speakerWin.document.getElementById('next');
+          speakerNotes = speakerWin.document.getElementById('notes');
+          speakerProgNum = speakerWin.document.getElementById('prog-num');
+          speakerProgTot = speakerWin.document.getElementById('prog-total');
+          updateSpeakerView();
+        } catch (e) { /* ignora */ }
+      };
+      setTimeout(setupRefs, 250);
+      setTimeout(updateSpeakerView, 800);
+      setTimeout(updateSpeakerView, 1600);
+    }
+
+    function updateSpeakerView() {
+      if (!speakerWin || speakerWin.closed) return;
+      try {
+        if (!speakerIframe) speakerIframe = speakerWin.document.getElementById('next');
+        if (!speakerNotes) speakerNotes = speakerWin.document.getElementById('notes');
+        if (!speakerProgNum) speakerProgNum = speakerWin.document.getElementById('prog-num');
+        if (!speakerProgTot) speakerProgTot = speakerWin.document.getElementById('prog-total');
+      } catch (e) { return; }
+
+      const indices = Reveal.getIndices();
+      const totalH = Reveal.getTotalSlides();
+      const currentSlide = Reveal.getCurrentSlide();
+      const fragments = currentSlide.querySelectorAll('.fragment');
+      const visibleFrags = currentSlide.querySelectorAll('.fragment.visible').length;
+
+      let nextH = indices.h;
+      let nextV = indices.v || 0;
+      let nextF = -1;
+
+      if (fragments.length > 0 && visibleFrags < fragments.length) {
+        nextF = visibleFrags; // próximo fragment a aparecer
+      } else if (nextH < totalH - 1) {
+        nextH += 1;
+        nextV = 0;
+        nextF = -1;
+      } else {
+        // já no último slide e sem mais fragments — mantém na visualização final
+        nextF = fragments.length - 1;
+      }
+
+      const newHash = '#/' + nextH + '/' + nextV + (nextF >= 0 ? '/' + nextF : '');
+
+      try {
+        if (speakerIframe && speakerIframe.contentWindow) {
+          if (speakerIframe.contentWindow.location.hash !== newHash) {
+            speakerIframe.contentWindow.location.hash = newHash;
+          }
+        }
+      } catch (e) {
+        // fallback: recarrega o src
+        if (speakerIframe) speakerIframe.src = location.origin + location.pathname + '?nextview=1' + newHash;
+      }
+
+      // Notas do slide atual
+      if (speakerNotes) {
+        const notes = currentSlide.querySelector('aside.notes');
+        speakerNotes.innerHTML = notes ? notes.innerHTML : '';
+      }
+      // Progresso
+      if (speakerProgNum) speakerProgNum.textContent = (indices.h + 1);
+      if (speakerProgTot) speakerProgTot.textContent = totalH;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Módulo 4: Modelos e Segurança — IA no Dia a Dia</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="animated-bg"></div>
+  <div class="grid-overlay"></div>
+
+  <a href="index.html" class="nav-back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="19" y1="12" x2="5" y2="12"></line>
+      <polyline points="12 19 5 12 12 5"></polyline>
+    </svg>
+    Voltar ao Menu
+  </a>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Capa -->
+      <section class="cover-slide">
+        <div class="module-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Módulo 04
+        </div>
+        <h2>Modelos e Segurança</h2>
+        <h3>Qual IA usar e quais os limites de segurança</h3>
+      </section>
+
+      <!-- 1. Caixa de Ferramentas -->
+      <section>
+        <span class="pill">Modelos</span>
+        <h2>A Caixa de Ferramentas</h2>
+        <p>Nem toda IA serve para tudo. Quem usa as ferramentas de forma avançada sabe a hora de <strong>trocar o aplicativo</strong>.</p>
+        <ul>
+          <li>Se uma sair do ar, você precisa saber ir para outra.</li>
+          <li>Cada empresa treinou seu modelo com focos diferentes (criatividade vs precisão vs dados).</li>
+        </ul>
+      </section>
+
+      <!-- 2. ChatGPT (com prós e contras) -->
+      <section>
+        <h2 style="color: #34d399;">ChatGPT (OpenAI)</h2>
+        <p>O <strong>cérebro lógico e estratégico</strong>.</p>
+
+        <div class="pros-cons">
+          <div class="pro fragment slide-up">
+            <div class="label">✓ Melhor lado</div>
+            Planejamento, brainstorming, tradução estrutural e criação de manuais. Ótimo para projetos complexos.
+          </div>
+          <div class="con fragment slide-up">
+            <div class="label">✕ Pior lado</div>
+            Texto puro soa "muito IA" — palavras como <em>"potencializar"</em>, <em>"mergulhar"</em>, <em>"jornada"</em>.
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Claude (com prós e contras) -->
+      <section>
+        <h2 style="color: #fbbf24;">Claude (Anthropic)</h2>
+        <p>O <strong>redator genial</strong> de copywriting.</p>
+
+        <div class="pros-cons">
+          <div class="pro fragment slide-up">
+            <div class="label">✓ Melhor lado</div>
+            Escrita <strong>muito mais humana e natural</strong>. Limite de leitura enorme — joga PDFs gigantes para ele analisar.
+          </div>
+          <div class="con fragment slide-up">
+            <div class="label">✕ Pior lado</div>
+            <strong>Janela de uso de 5 horas</strong> — depois trava até reabrir. No plano gratuito, gasta o recurso máximo rapidamente.
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Gemini (com prós e contras) -->
+      <section>
+        <h2 style="color: var(--cyan);">Gemini (Google)</h2>
+        <p>O <strong>analista de dados atualizado</strong>.</p>
+
+        <div class="pros-cons">
+          <div class="pro fragment slide-up">
+            <div class="label">✓ Melhor lado</div>
+            Buscas na web em <strong>tempo real</strong> e integração nativa com Google Sheets/Docs. Notícias atuais sem custo.
+          </div>
+          <div class="con fragment slide-up">
+            <div class="label">✕ Pior lado</div>
+            Texto criativo é mais raso que Claude. Para <em>copywriting</em> humano, perde feio.
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Fluxo Integrado -->
+      <section>
+        <span class="pill" style="background: rgba(96,165,250,0.18); border-color: rgba(96,165,250,0.45); color: var(--baby-blue);">Fluxo profissional</span>
+        <h2>Fluxo de Trabalho Integrado</h2>
+        <p>Você pode <strong>combinar</strong> o que cada um faz de melhor para um resultado perfeito.</p>
+
+        <div class="glass-card">
+          <ol style="padding-left: 0; list-style: none; margin: 0;">
+            <li class="fragment slide-up" style="margin: 12px 0; padding: 14px 18px; background: rgba(74,222,128,0.10); border-left: 4px solid var(--green); border-radius: 8px;">
+              <strong style="color: var(--green);">1. ChatGPT:</strong> "Atue como gerente e crie um plano macro de 3 passos para vender mais lente de contato dental em Dezembro."
+            </li>
+            <li class="fragment slide-up" style="margin: 12px 0; padding: 14px 18px; background: rgba(251,146,60,0.10); border-left: 4px solid var(--orange); border-radius: 8px;">
+              <strong style="color: var(--orange);">2. Claude:</strong> "Pegue o Passo 2 desse plano e escreva o roteiro do vídeo que o médico gravará."
+            </li>
+            <li class="fragment slide-up" style="margin: 12px 0; padding: 14px 18px; background: rgba(34,211,238,0.10); border-left: 4px solid var(--cyan); border-radius: 8px;">
+              <strong style="color: var(--cyan);">3. Gemini:</strong> "Pegue o plano completo e estruture num formato perfeito para exportar para o Google Sheets."
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 6. O QUE NÃO FAZER (blocos chamativos) -->
+      <section>
+        <span class="pill" style="background: rgba(185,28,28,0.20); border-color: rgba(185,28,28,0.55); color: #fca5a5;">⚠ Risco real</span>
+        <h2>O que NÃO fazer</h2>
+
+        <div class="danger-grid">
+          <div class="danger-block fragment slide-up">
+            <div class="danger-icon">🔒</div>
+            <h4>Vazar Dados (LGPD)</h4>
+            <p>Nada de nomes, CPFs, exames reais ou faturamento. As plataformas <strong>treinam com seus dados</strong>.<br><br>Use: <em>"Paciente A, Paciente B"</em>.</p>
+          </div>
+          <div class="danger-block fragment slide-up">
+            <div class="danger-icon">🩺</div>
+            <h4>Pular Revisão Médica</h4>
+            <p>Recomendações técnicas (cuidados pós-op) <strong>precisam de validação</strong> humana especialista antes de qualquer envio.</p>
+          </div>
+          <div class="danger-block fragment slide-up">
+            <div class="danger-icon">📋</div>
+            <h4>Ctrl+C / Ctrl+V Preguiçoso</h4>
+            <p>Mandar e-mail com <em>"[Insira o nome da clínica aqui]"</em> porque não leu até o final. <strong>Sempre revise.</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Mensagem Final (impact slide com grow→shrink) -->
+      <section class="impact-slide">
+        <h2 class="impact-title">A IA não substitui pessoas</h2>
+        <p class="fragment impact-sub">Pessoas que usam IA <strong>substituirão</strong> pessoas que não usam.</p>
+      </section>
+
+      <!-- 8. Ação -->
+      <section class="cover-slide">
+        <div class="module-badge">Ação</div>
+        <h2 style="font-size: 2.6em;">Não existe tempo certo<br>para começar.</h2>
+        <h3 style="margin-top: 10px; color: var(--baby-blue);">O certo é começar hoje, da maneira correta.</h3>
+        <p class="fragment slide-up" style="font-size: 1.15em; max-width: 720px; margin-top: 30px;">
+          Quem aplicar a estrutura <strong class="blue">OCFT</strong> e o <strong class="accent">Modo Roteiro</strong> a partir de hoje, dobra a produtividade na próxima semana.
+        </p>
+        <p class="fragment slide-up" style="margin-top: 30px; color: var(--baby-blue); font-size: 1.5em; font-weight: 700;">
+          Mãos à obra. 🚀
+        </p>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: 'c/t',
+      transition: 'slide',
+      backgroundTransition: 'fade',
+      controls: true,
+      progress: true,
+      width: 1280,
+      height: 800,
+      margin: 0.06,
+      minScale: 0.2,
+      maxScale: 2.0
+    });
+
+    // Impact slide: quando o fragment "impact-sub" aparece, o título encolhe
+    Reveal.on('fragmentshown', e => {
+      const sec = e.fragment.closest('section');
+      if (sec && sec.classList.contains('impact-slide')) sec.classList.add('phase-2');
+    });
+    Reveal.on('fragmenthidden', e => {
+      const sec = e.fragment.closest('section');
+      if (sec && sec.classList.contains('impact-slide')) sec.classList.remove('phase-2');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Módulo 3: Prompts — IA no Dia a Dia</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="animated-bg"></div>
+  <div class="grid-overlay"></div>
+
+  <a href="index.html" class="nav-back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="19" y1="12" x2="5" y2="12"></line>
+      <polyline points="12 19 5 12 12 5"></polyline>
+    </svg>
+    Voltar ao Menu
+  </a>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Capa -->
+      <section class="cover-slide">
+        <div class="module-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          Módulo 03
+        </div>
+        <h2>A Ciência dos Prompts</h2>
+        <h3>Aprenda a pedir corretamente para a máquina</h3>
+      </section>
+
+      <!-- 1. Fórmula OCFT (cascata) -->
+      <section>
+        <span class="pill">Fórmula essencial</span>
+        <h2>A Fórmula OCFT</h2>
+        <p>Todo comando profissional deveria ter <strong>4 elementos obrigatórios</strong>:</p>
+
+        <div class="feature-grid">
+          <div class="feature-card fragment slide-up" style="border-left: 4px solid var(--baby-blue);">
+            <div class="icon" style="background: rgba(147,197,253,0.2);">🎯</div>
+            <h4 style="color: var(--baby-blue);">[O]bjetivo</h4>
+            <p>A tarefa em si — "Escreva um e-mail", "Resuma".</p>
+          </div>
+          <div class="feature-card fragment slide-up" style="border-left: 4px solid var(--orange);">
+            <div class="icon" style="background: rgba(251,146,60,0.2);">🌐</div>
+            <h4 style="color: var(--orange);">[C]ontexto</h4>
+            <p>Para que e para quem? "Pacientes que não voltam há 1 ano."</p>
+          </div>
+          <div class="feature-card fragment slide-up" style="border-left: 4px solid var(--green);">
+            <div class="icon" style="background: rgba(74,222,128,0.2);">📐</div>
+            <h4 style="color: var(--green);">[F]ormato</h4>
+            <p>Como receber? "Tabela", "Bullet points", "Máx 100 palavras".</p>
+          </div>
+          <div class="feature-card fragment slide-up" style="border-left: 4px solid var(--cyan);">
+            <div class="icon" style="background: rgba(34,211,238,0.2);">🎭</div>
+            <h4 style="color: var(--cyan);">[T]om</h4>
+            <p>Qual a "voz"? "Empático", "Sério", "Com senso de urgência".</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. O Erro Mais Comum -->
+      <section>
+        <span class="pill">Erro comum</span>
+        <h2>O Erro Mais Comum</h2>
+        <p>A maioria das pessoas esquece do <span class="highlight">Tom</span> e do <span class="highlight">Formato</span>.</p>
+
+        <div class="compare-grid">
+          <div class="compare-card bad">
+            <div class="label">Sem TOM</div>
+            Texto genérico, parece locutor de rádio ou propaganda antiga de TV.
+          </div>
+          <div class="compare-card bad">
+            <div class="label">Sem FORMATO</div>
+            5 parágrafos gigantes para uma simples mensagem de WhatsApp.
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Tokens -->
+      <section>
+        <span class="pill" style="background: rgba(34,211,238,0.15); border-color: rgba(34,211,238,0.4); color: var(--cyan);">Conceito técnico</span>
+        <h2>Entendendo os "Tokens"</h2>
+
+        <div class="split">
+          <div>
+            <p>Imagine o Token como <strong>"sílabas"</strong> ou pedaços de palavras.</p>
+            <p>A IA possui uma <span class="blue">"Janela de Contexto"</span> — a memória de curto prazo dela naquela aba de chat.</p>
+          </div>
+          <div class="img-slot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            Espaço para imagem — visualização de tokens
+          </div>
+        </div>
+
+        <div class="prompt-box warn">
+<strong>Atenção:</strong> Quanto mais o chat fica longo, mais ela começa a "esquecer" as regras que você passou no começo da conversa.
+        </div>
+      </section>
+
+      <!-- 4. Modo Roteiro (substitui Homem das Cavernas) -->
+      <section>
+        <span class="pill" style="background: rgba(74,222,128,0.15); border-color: rgba(74,222,128,0.4); color: var(--green);">Método secreto</span>
+        <h2>Modo Roteiro</h2>
+        <p>Escreva prompts como se fosse um <strong>roteiro estruturado</strong> — separe ação, regras e dados visualmente. A IA segue à risca, sem alucinar.</p>
+
+        <div class="prompt-box good">
+<strong>EXEMPLO — MODO ROTEIRO:</strong>
+
+AÇÃO: Criar 3 opções de assunto de email.
+TEMA: Promoção dia das mães (Clareamento 20% OFF).
+PÚBLICO: Pacientes ativos na nossa base.
+
+REGRAS:
+— Máximo 5 palavras de tamanho.
+— Usar curiosidade para instigar a abertura.
+— PROIBIDO usar a palavra "promoção" ou "desconto".
+        </div>
+
+        <div class="quote-block">
+          Direto. Estruturado. Sem alucinação.
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: 'c/t',
+      transition: 'slide',
+      backgroundTransition: 'fade',
+      controls: true,
+      progress: true,
+      width: 1280,
+      height: 800,
+      margin: 0.06,
+      minScale: 0.2,
+      maxScale: 2.0
+    });
+  </script>
+</body>
+</html>

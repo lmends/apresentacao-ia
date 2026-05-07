@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Módulo 1: Conceitos — IA no Dia a Dia</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="animated-bg"></div>
+  <div class="grid-overlay"></div>
+
+  <a href="index.html" class="nav-back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="19" y1="12" x2="5" y2="12"></line>
+      <polyline points="12 19 5 12 12 5"></polyline>
+    </svg>
+    Voltar ao Menu
+  </a>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Capa -->
+      <section class="cover-slide">
+        <div class="module-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+          Módulo 01
+        </div>
+        <h2>Conceitos Essenciais</h2>
+        <h3>Como sair do amadorismo e entender o núcleo da IA</h3>
+      </section>
+
+      <!-- 1. Amador vs Avançado (cascata) -->
+      <section>
+        <span class="pill">Contexto</span>
+        <h2>Uso Amador vs. Avançado</h2>
+
+        <p class="fragment slide-up">A maioria das pessoas usa a IA como um <strong>"Google melhorado"</strong>, fazendo perguntas curtas e esperando mágica. O verdadeiro ganho está em delegar tarefas, não em fazer perguntas.</p>
+
+        <div class="compare-grid">
+          <div class="compare-card bad fragment slide-up">
+            <div class="label"><span>✕</span> Uso Amador</div>
+            "Como responder paciente irritado com cancelamento de agenda?"
+          </div>
+          <div class="compare-card good fragment slide-up">
+            <div class="label"><span>✓</span> Uso Avançado</div>
+            "Crie 3 respostas possíveis para lidar com pacientes que possam reclamar do tempo de espera. Tom apaziguador, máximo 3 linhas cada."
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Quebra de expectativa (cascata) -->
+      <section>
+        <span class="pill">Mindset</span>
+        <h2>A IA não te substitui — ela te <span class="baby">amplifica</span></h2>
+        <p>Ela permite que você faça o trabalho de 3 pessoas no mesmo tempo.</p>
+
+        <div class="feature-grid">
+          <div class="feature-card fragment slide-up">
+            <div class="icon">🎬</div>
+            <h4>Automação</h4>
+            <p>Você passa a ser <strong>revisor</strong> de conteúdo, não criador do zero.</p>
+          </div>
+          <div class="feature-card fragment slide-up">
+            <div class="icon">⚡</div>
+            <h4>Velocidade</h4>
+            <p>Texto que levaria <strong>2 horas</strong> é rascunhado em 2-5 minutos.</p>
+          </div>
+          <div class="feature-card fragment slide-up">
+            <div class="icon">📈</div>
+            <h4>Escala</h4>
+            <p>Quem domina a IA <strong>substitui quem não sabe usar</strong>.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Efeito Multiplicador -->
+      <section>
+        <span class="pill">Insight</span>
+        <h2>O Efeito Multiplicador</h2>
+
+        <div class="stat-row">
+          <div class="stat-card fragment slide-up">
+            <div class="num">2-10x</div>
+            <div class="label">Mais produção</div>
+          </div>
+          <div class="stat-card fragment slide-up" style="border-color: rgba(185,28,28,0.5); background: rgba(127,29,29,0.10);">
+            <div class="num" style="background: linear-gradient(135deg, #b91c1c, #f87171); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">10x</div>
+            <div class="label">Mais erros se mal usado</div>
+          </div>
+        </div>
+
+        <div class="fragment slide-up" style="margin-top: 20px; padding: 18px 22px; background: linear-gradient(135deg, rgba(37,99,235,0.18), rgba(34,211,238,0.08)); border-left: 5px solid var(--baby-blue); border-radius: 12px;">
+          <p style="margin: 0; font-size: 1.15em; color: var(--text);"><strong>A IA é obediente.</strong> <span class="baby">Instrução ruim → resposta ruim em segundos.</span></p>
+        </div>
+
+        <p class="fragment slide-up" style="margin-top: 14px;"><span class="bad">Risco:</span> copiar e colar sem ler. A IA não tem o contexto do seu negócio se você não ensinar.</p>
+      </section>
+
+      <!-- 4. Fundamento -->
+      <section>
+        <span class="pill">Fundamento</span>
+        <h2>Ela não pensa, ela prevê</h2>
+
+        <div class="split">
+          <div>
+            <p>A IA é um <strong>modelo matemático de probabilidade</strong>, não um cérebro humano.</p>
+            <p>Ela lê sua frase e <span class="accent">"adivinha"</span> qual palavra deve vir a seguir com base em estatísticas da internet.</p>
+          </div>
+          <div class="img-slot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            Espaço para imagem — diagrama de tokens / probabilidade
+          </div>
+        </div>
+
+        <div class="prompt-box warn">
+<strong>O Perigo:</strong> Como ela foi feita para <em>agradar</em> e completar frases, ela sempre tenta responder — mesmo quando não tem a menor ideia do que está falando.
+        </div>
+      </section>
+
+      <!-- 5. Alucinação - pergunta primeiro -->
+      <section>
+        <span class="pill" style="background: rgba(185,28,28,0.18); border-color: rgba(185,28,28,0.5); color: var(--bordo-light);">Risco crítico</span>
+        <h2>Alucinação — o que é?</h2>
+
+        <div class="fragment slide-up" style="text-align: center; margin: 40px 0; font-size: 1.6em; font-weight: 700; color: var(--baby-blue);">
+          Como vocês definem alucinação da IA?
+        </div>
+
+        <div class="fragment slide-up prompt-box bad">
+<strong>Alucinação:</strong> quando a IA <em>inventa</em> dados, preços, regras ou fatos com extrema confiança — como se fosse verdade absoluta.
+        </div>
+      </section>
+
+      <!-- 5b. Alucinação na prática (AmorSaúde) -->
+      <section>
+        <span class="pill" style="background: rgba(185,28,28,0.18); border-color: rgba(185,28,28,0.5); color: var(--bordo-light);">Caso real</span>
+        <h2>Exemplo prático na clínica</h2>
+
+        <div class="compare-grid">
+          <div class="compare-card bad fragment slide-up">
+            <div class="label"><span>✕</span> Sem contexto</div>
+            <strong>"Qual o valor da consulta na AmorSaúde?"</strong><br><br>
+            → A IA chuta com confiança: <strong>"R$ 15,00"</strong>.<br>
+            <em>Valor totalmente inventado.</em>
+          </div>
+          <div class="compare-card good fragment slide-up">
+            <div class="label"><span>✓</span> Com contexto</div>
+            <strong>"De acordo com o site amorsaude.com.br, qual o valor da consulta particular?"</strong><br><br>
+            → Agora ela responde: <strong>"R$ 60,00"</strong>.<br>
+            <em>Valor real, baseado na fonte.</em>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contexto é a cura -->
+      <section>
+        <span class="pill" style="background: rgba(74,222,128,0.15); border-color: rgba(74,222,128,0.4); color: var(--green);">A Solução</span>
+        <h2>O Contexto é a Cura</h2>
+        <p>A única forma de evitar alucinação e ganhar qualidade é <strong>"alimentar" a IA antes da ordem</strong>.</p>
+
+        <div class="prompt-box good">
+<strong>Abordagem certa:</strong>
+"Aqui está a nossa tabela de preços: [colar tabela].
+
+Baseado UNICAMENTE nestes dados, monte uma mensagem de orçamento para enviar ao paciente."
+        </div>
+
+        <div class="quote-block">
+          Lixo entra, lixo sai.<br>
+          Contexto rico entra, material excelente sai.
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: 'c/t',
+      transition: 'slide',
+      backgroundTransition: 'fade',
+      controls: true,
+      progress: true,
+      width: 1280,
+      height: 800,
+      margin: 0.06,
+      minScale: 0.2,
+      maxScale: 2.0
+    });
+  </script>
+</body>
+</html>
