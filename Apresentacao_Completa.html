@@ -106,7 +106,7 @@
           <p style="margin: 0; font-size: 1.15em; color: var(--text);"><strong>A IA é obediente.</strong> <span class="baby">Instrução ruim → resposta ruim em segundos.</span></p>
         </div>
 
-        <p class="fragment slide-up" style="margin-top: 14px;"><span class="bad">Risco:</span> copiar e colar sem ler. A IA não tem o contexto do seu negócio se você não ensinar.</p>
+        <p class="fragment slide-up" style="margin-top: 14px;"><span class="bad">Risco:</span> copiar e colar sem ler. A IA não tem o contexto do seu projeto se você não ensinar.</p>
       </section>
 
       <!-- 4. Fundamento -->
@@ -120,8 +120,7 @@
             <p>Ele analisa sua frase e calcula, com base em milhões de textos, qual a próxima palavra <span class="accent">mais provável</span>.</p>
           </div>
           <div class="img-slot">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/></svg>
-            Espaço para imagem — diagrama de probabilidade
+            <img src="grafico_de_probabilidade.jpg" alt="">
           </div>
         </div>
 
@@ -185,8 +184,8 @@
         <div class="fragment slide-up">
           <div class="compare-card good" style="margin: 14px 0;">
             <div class="label">✅ Contextualizado</div>
-            <strong>"Aja como nossa recepcionista Ana. WhatsApp curto (max 3 linhas) lembrando do retorno amanhã às 14h. Tom amigável + emoji."</strong><br><br>
-            <em>"Oi [Nome]! Tudo bem? Passando só pra lembrar do nosso retorno amanhã às 14h. Te esperamos! 😊"</em>
+            <strong>"Aja como nossa recepcionista. WhatsApp curto (max 3 linhas) lembrando da consulta amanhã às 14h. Tom amigável + emoji."</strong><br><br>
+            <em>"Oi [Nome]! Tudo bem? Passando só pra lembrar da nossa consulta amanhã às 14h. Te esperamos! 😊"</em>
           </div>
         </div>
       </section>
@@ -255,7 +254,7 @@
         </ul>
 
         <div class="prompt-box good">
-"Crie um script de WhatsApp para avisar que a Dra. Laura está com 40 minutos de atraso devido a uma emergência cirúrgica. Dê duas opções: uma formal e outra acolhedora."
+"Crie um script de WhatsApp para avisar que a Dra. Laura está com 40 minutos de atraso devido a uma emergência médica. Dê duas opções: uma formal e outra acolhedora."
         </div>
       </section>
 
@@ -291,7 +290,7 @@
       <section>
         <span class="pill" style="background: rgba(185,28,28,0.18); border-color: rgba(185,28,28,0.5); color: var(--bordo-light);">Importante</span>
         <h2>Direção é fundamental</h2>
-        <p>A IA é o estagiário mais rápido do mundo — mas você ainda é o gerente.</p>
+        <p>A IA é o estagiário mais rápido e capaz do mundo — mas ainda é um estagiário que precisa de um gestor.</p>
 
         <div class="feature-grid">
           <div class="feature-card fragment slide-up">
@@ -372,13 +371,35 @@
         </div>
       </section>
 
+      <!-- 14b. Overthinking -->
+      <section>
+        <span class="pill" style="background: rgba(185,28,28,0.18); border-color: rgba(185,28,28,0.5); color: var(--bordo-light);">Cuidado</span>
+        <h2>O Perigo do Overthinking</h2>
+        <p>Criar um prompt longo demais com <strong>muitas regras conflitantes</strong> ou várias tarefas simultâneas confunde a IA.</p>
+
+        <div class="compare-grid">
+          <div class="compare-card bad">
+            <div class="label">✕ Overthinking</div>
+            "Escreva um post, seja criativo mas não use palavras difíceis, inclua jargões técnicos mas para leigos, seja engraçado mas extremamente formal."
+          </div>
+          <div class="compare-card good">
+            <div class="label">✓ Foco e Clareza</div>
+            Divida em partes: Peça o conteúdo primeiro, depois ajuste o tom. <strong>Deixe a IA respirar</strong> entre uma instrução e outra.
+          </div>
+        </div>
+
+        <p class="fragment slide-up" style="text-align: center; margin-top: 20px; font-size: 1.1em;">
+          Seja claro e objetivo. <strong>Um bom prompt não precisa ser um livro de regras complexas.</strong>
+        </p>
+      </section>
+
       <!-- 15. Tokens -->
       <section>
         <span class="pill" style="background: rgba(34,211,238,0.15); border-color: rgba(34,211,238,0.4); color: var(--cyan);">Conceito técnico</span>
         <h2>O que são Tokens?</h2>
-        <p>O token é a <strong>"sílaba" ou "palavra"</strong> que a máquina lê e cobra.</p>
+        <p>O token é a <strong>"sílaba" ou "palavra"</strong> que a máquina lê e <strong>cobra</strong>💸.</p>
         <ul>
-          <li>As IAs possuem <strong>limite de memória de curto prazo</strong> por conversa.</li>
+          <li>As IAs possuem <strong>limite de memória de curto prazo</strong> por conversa. (Janela de Contexto)</li>
           <li>Se a conversa fica gigante, ela começa a esquecer o que você disse lá em cima.</li>
         </ul>
 
@@ -389,7 +410,7 @@ A "Context Window" é a memória de curto prazo. Quanto maior o chat, mais ela e
 
       <!-- 16. Modo Roteiro (substitui Homem das Cavernas) -->
       <section>
-        <span class="pill" style="background: rgba(74,222,128,0.15); border-color: rgba(74,222,128,0.4); color: var(--green);">Método secreto</span>
+        <span class="pill" style="background: rgba(74,222,128,0.15); border-color: rgba(74,222,128,0.4); color: var(--green);">Método secreto (mas nem tão secreto assim...)</span>
         <h2>Modo Roteiro</h2>
         <p>Escreva prompts como se fosse um <strong>roteiro estruturado</strong> — separe ação, regras e dados visualmente. A IA segue à risca, sem alucinar.</p>
 
@@ -414,7 +435,7 @@ REGRAS:
         <div class="cover-slide">
           <div class="module-badge">Parte 04</div>
           <h2 style="font-size: 3em;">Modelos e Boas Práticas</h2>
-          <h3>Qual IA usar e como proteger sua clínica</h3>
+          <h3>Qual IA usar e como proteger os dados confidenciais</h3>
         </div>
       </section>
 
@@ -422,33 +443,47 @@ REGRAS:
       <section>
         <span class="pill">Modelos</span>
         <h2>A Caixa de Ferramentas</h2>
-        <p>Não confie em apenas uma ferramenta para tudo.</p>
-        <ul>
-          <li>Se uma sair do ar, você precisa saber ir para outra.</li>
-          <li>Cada empresa treinou seu modelo com focos diferentes (criatividade vs precisão vs dados).</li>
-        </ul>
+        
+        <div class="split" style="align-items: center;">
+          <div>
+            <p>Não confie em apenas uma ferramenta para tudo.</p>
+            <ul>
+              <li style="margin-bottom: 12px;"><strong>Se uma sair do ar</strong>, você precisa ter uma alternativa (assim como a fenda salva quando a philips não serve).</li>
+              <li>Cada empresa treinou seu modelo com focos diferentes (criatividade vs precisão vs dados).</li>
+            </ul>
+          </div>
+          <div class="img-slot" style="max-width: 400px; margin: 0 auto; border-radius: 12px; overflow: hidden; border: 2px solid rgba(255,255,255,0.1); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+            <img src="combo_screw_head.png" alt="Parafuso com cabeça combinada philips e fenda">
+          </div>
+        </div>
       </section>
 
       <!-- 18. ChatGPT (com prós e contras) -->
       <section>
-        <h2 style="color: #34d399;">ChatGPT (OpenAI)</h2>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 16px; margin-bottom: 15px;">
+          <img src="logo_chatgpt.png" alt="Logo ChatGPT" style="width: 48px; height: 48px; object-fit: contain; border-radius: 8px;">
+          <h2 style="color: #34d399; margin: 0;">ChatGPT (OpenAI)</h2>
+        </div>
         <p>O <strong>cérebro lógico e estratégico</strong>.</p>
 
         <div class="pros-cons">
           <div class="pro">
             <div class="label">✓ Melhor lado</div>
-            Planejamento, brainstorming, tradução estrutural e criação de manuais. Ótimo para pensar projetos complexos.
+            Planejamento, brainstorming, tradução estrutural e criação de manuais. Ótimo para pensar projetos complexos e longos.
           </div>
           <div class="con">
             <div class="label">✕ Pior lado</div>
-            Texto puro soa "muito IA" — palavras como <em>"potencializar"</em>, <em>"mergulhar"</em>, <em>"jornada"</em>.
+            Texto puro soa "muito IA" — palavras como <em>"potencializar"</em>, <em>"mergulhar"</em>, <em>"jornada"</em>, sem os devidos ajustes terá que fazer muitas edições.
           </div>
         </div>
       </section>
 
       <!-- 19. Claude (com prós e contras) -->
       <section>
-        <h2 style="color: #fbbf24;">Claude (Anthropic)</h2>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 16px; margin-bottom: 15px;">
+          <img src="logo_claude.png" alt="Logo Claude" style="width: 48px; height: 48px; object-fit: contain; border-radius: 8px;">
+          <h2 style="color: #fbbf24; margin: 0;">Claude (Anthropic)</h2>
+        </div>
         <p>O <strong>redator genial</strong> de copywriting.</p>
 
         <div class="pros-cons">
@@ -458,14 +493,17 @@ REGRAS:
           </div>
           <div class="con">
             <div class="label">✕ Pior lado</div>
-            <strong>Janela de uso de 5 horas</strong> — depois trava até reabrir. No plano gratuito, gasta o recurso máximo rapidamente.
+            <strong>Janela de uso de 5 horas</strong> — depois trava até reabrir. No plano gratuito, gasta o recurso (tokens) no máximo a depender do modelo.
           </div>
         </div>
       </section>
 
       <!-- 20. Gemini (com prós e contras) -->
       <section>
-        <h2 style="color: var(--cyan);">Gemini (Google)</h2>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 16px; margin-bottom: 15px;">
+          <img src="logo_gemini.png" alt="Logo Gemini" style="width: 48px; height: 48px; object-fit: contain; border-radius: 8px;">
+          <h2 style="color: var(--cyan); margin: 0;">Gemini (Google)</h2>
+        </div>
         <p>O <strong>analista de dados atualizado</strong>.</p>
 
         <div class="pros-cons">
@@ -475,7 +513,7 @@ REGRAS:
           </div>
           <div class="con">
             <div class="label">✕ Pior lado</div>
-            Texto criativo é mais raso que Claude. Para <em>copywriting</em> humano, perde feio.
+            Texto criativo é mais raso que Claude. Para <em>copywriting</em> humano, geralmente gera muito texto repetitivo.
           </div>
         </div>
       </section>
@@ -483,13 +521,13 @@ REGRAS:
       <!-- 21. Fluxo Integrado -->
       <section>
         <span class="pill" style="background: rgba(96,165,250,0.18); border-color: rgba(96,165,250,0.45); color: var(--baby-blue);">Fluxo profissional</span>
-        <h2>Fluxo de Trabalho Integrado</h2>
+        <h2>Fluxo de Trabalho Integrado (Exemplo)</h2>
         <p>Profissionais avançados <strong>combinam</strong> os modelos.</p>
 
         <div class="glass-card">
           <ol style="padding-left: 0; list-style: none; margin: 0;">
             <li class="fragment slide-up" style="margin: 12px 0; padding: 14px 18px; background: rgba(74,222,128,0.10); border-left: 4px solid var(--green); border-radius: 8px;">
-              <strong style="color: var(--green);">1. ChatGPT:</strong> "Atue como gerente comercial e liste 5 ideias para batermos a meta de Invisalign neste mês."
+              <strong style="color: var(--green);">1. ChatGPT:</strong> "Atue como gerente comercial e liste 5 ideias para batermos a meta de implantes neste mês."
             </li>
             <li class="fragment slide-up" style="margin: 12px 0; padding: 14px 18px; background: rgba(251,146,60,0.10); border-left: 4px solid var(--orange); border-radius: 8px;">
               <strong style="color: var(--orange);">2. Claude:</strong> "Com base na ideia 3, escreva a sequência de mensagens de WhatsApp para os pacientes."
@@ -536,7 +574,7 @@ REGRAS:
         <h2 style="font-size: 2.6em;">Não existe tempo certo<br>para começar.</h2>
         <h3 style="margin-top: 10px; color: var(--baby-blue);">O certo é começar hoje, da maneira correta.</h3>
         <p class="fragment slide-up" style="font-size: 1.15em; max-width: 720px; margin-top: 30px;">
-          Quem aplicar a estrutura <strong class="blue">OCFT</strong> e o <strong class="accent">Modo Roteiro</strong> a partir de hoje, dobra a produtividade na próxima semana.
+          Quem aplicar a estrutura <strong class="blue">OCFT</strong> e o <strong class="accent">Modo Roteiro</strong> a partir de hoje, dobra a produtividade nas próximas semanas.
         </p>
         <p class="fragment slide-up" style="margin-top: 30px; color: var(--baby-blue); font-size: 1.5em; font-weight: 700;">
           Mãos à obra. 🚀

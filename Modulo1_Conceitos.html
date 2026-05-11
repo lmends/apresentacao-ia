@@ -97,7 +97,7 @@
           <p style="margin: 0; font-size: 1.15em; color: var(--text);"><strong>A IA é obediente.</strong> <span class="baby">Instrução ruim → resposta ruim em segundos.</span></p>
         </div>
 
-        <p class="fragment slide-up" style="margin-top: 14px;"><span class="bad">Risco:</span> copiar e colar sem ler. A IA não tem o contexto do seu negócio se você não ensinar.</p>
+        <p class="fragment slide-up" style="margin-top: 14px;"><span class="bad">Risco:</span> copiar e colar sem ler. A IA não tem o contexto do seu projeto se você não ensinar.</p>
       </section>
 
       <!-- 4. Fundamento -->
@@ -111,8 +111,7 @@
             <p>Ela lê sua frase e <span class="accent">"adivinha"</span> qual palavra deve vir a seguir com base em estatísticas da internet.</p>
           </div>
           <div class="img-slot">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-            Espaço para imagem — diagrama de tokens / probabilidade
+            <img src="grafico_de_probabilidade.jpg" alt="">
           </div>
         </div>
 
@@ -156,22 +155,44 @@
         </div>
       </section>
 
-      <!-- 6. Contexto é a cura -->
+      <!-- 6. Genérico vs Contextualizado (cascata) -->
       <section>
-        <span class="pill" style="background: rgba(74,222,128,0.15); border-color: rgba(74,222,128,0.4); color: var(--green);">A Solução</span>
-        <h2>O Contexto é a Cura</h2>
-        <p>A única forma de evitar alucinação e ganhar qualidade é <strong>"alimentar" a IA antes da ordem</strong>.</p>
+        <span class="pill">Comparativo prático</span>
+        <h2>Pedido Genérico vs. Contextualizado</h2>
 
-        <div class="prompt-box good">
-<strong>Abordagem certa:</strong>
-"Aqui está a nossa tabela de preços: [colar tabela].
-
-Baseado UNICAMENTE nestes dados, monte uma mensagem de orçamento para enviar ao paciente."
+        <div class="fragment slide-up">
+          <div class="compare-card bad" style="margin: 14px 0;">
+            <div class="label">❌ Genérico</div>
+            <strong>"Escreva mensagem para confirmar consulta."</strong><br><br>
+            <em>Resultado: muito formal, engessado, longo.</em>
+          </div>
         </div>
 
+        <div class="fragment slide-up">
+          <div class="compare-card good" style="margin: 14px 0;">
+            <div class="label">✅ Contextualizado</div>
+            <strong>"Aja como nossa recepcionista. WhatsApp curto (max 3 linhas) lembrando da consulta amanhã às 14h. Tom amigável + emoji."</strong><br><br>
+            <em>"Oi [Nome]! Tudo bem? Passando só pra lembrar da nossa consulta amanhã às 14h. Te esperamos! 😊"</em>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Regra de Ouro -->
+      <section>
+        <span class="pill" style="background: rgba(251,191,36,0.15); border-color: rgba(251,191,36,0.4); color: var(--yellow);">Regra de Ouro</span>
+        <h2>A qualidade depende do contexto</h2>
+
         <div class="quote-block">
-          Lixo entra, lixo sai.<br>
-          Contexto rico entra, material excelente sai.
+          A qualidade da resposta é proporcional<br>ao contexto fornecido.
+        </div>
+
+        <div class="compare-grid" style="margin-top: 30px;">
+          <div class="compare-card bad">
+            <strong>Lixo entra</strong> → Lixo sai
+          </div>
+          <div class="compare-card good">
+            <strong>Contexto rico entra</strong> → Material pronto sai
+          </div>
         </div>
       </section>
 
